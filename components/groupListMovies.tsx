@@ -1,7 +1,6 @@
 import { getDataApi } from "@/lib/api/baseAPI";
 import GroupSliderList from "./UI/SliderList/groupSliderList";
 import { genre, Movie, MovieResponse, typeMovie } from "@/types/movieTypes";
-import { genresResponse } from "@/app/layout";
 import Link from "next/link";
 import { IconType } from "react-icons";
 

@@ -1,6 +1,8 @@
 import { createUrl } from "@/lib/createUrl";
-import { HeaderLinksType, IPopularCountries } from "@/types/movieTypes";
+import { CollectionItem, HeaderLinksType, IPopularCountries, TypeButton } from "@/types/movieTypes";
 import { Film, LoaderCircle, Popcorn, Tv } from "lucide-react";
+import { Flame, Star, Crown, Clock ,Radio , Trophy} from "lucide-react";
+
 
 export const headerLinks: HeaderLinksType[] = [
   {
@@ -83,7 +85,7 @@ export const popularCountries: IPopularCountries[] = [
 ];
 
 
- export const typeButtons = [
+ export const typeButtons:TypeButton[] = [
     {
       type: "movie",
       title: "Фильмы",
@@ -103,3 +105,68 @@ export const popularCountries: IPopularCountries[] = [
       icon: <Popcorn size={25} />,
     },
   ];
+
+
+
+
+  export  const collectionsMovie = [
+    {
+      id: 1,
+      title: "Популярное",
+      subTitle: "Смотрите самое популярное",
+      link: "popular",
+      icon: Flame,
+    },
+    {
+      id: 2,
+      title: "Топ рейтинг",
+      subTitle: "Фильмы с высоким рейтингом",
+      link: "top_rated",
+      icon: Star,
+    },
+    {
+      id: 3,
+      title: "Премьеры",
+      subTitle: "Самые свежие новинки",
+      link: "now_playing",
+      icon: Crown,
+    },
+    {
+      id: 4,
+      title: "Скоро",
+      subTitle: "Скоро на экранах",
+      link: "upcoming",
+      icon: Clock,
+    },
+  ];
+
+export const collectionsTv = [
+  {
+    id: 1,
+    title: "Выходит сегодня",
+    subTitle: "Серии и шоу, которые выходят сегодня",
+    link: "/airing_today",
+    icon: Flame, // 🔥 новинки сегодня
+  },
+  {
+    id: 2,
+    title: "В эфире",
+    subTitle: "Сериалы, которые сейчас выходят",
+    link: "/on_the_air",
+    icon: Radio, // 📡 эфир
+  },
+  {
+    id: 3,
+    title: "Топ рейтинга",
+    subTitle: "Сериалы с самым высоким рейтингом",
+    link: "/top_rated",
+    icon: Trophy, // 🏆 лучшие
+  },
+  {
+    id: 4,
+    title: "Популярное",
+    subTitle: "Самые популярные сериалы сейчас",
+    link: "/popular",
+    icon: Star, // ⭐ популярное
+  },
+];

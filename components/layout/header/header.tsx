@@ -22,6 +22,8 @@ export default async function Header() {
     ),
   ]);
 
+  
+
   return (
     <>
       <div className="hidden md:flex absolute top-0 my-container items-center w-full z-50">

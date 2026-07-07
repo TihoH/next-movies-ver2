@@ -1,22 +1,22 @@
+import { LucideIcon } from "lucide-react";
+
 export interface Movie {
-    name: string;
+  name: string;
   id: number;
   title: string;
   original_title: string;
   overview: string;
-
   backdrop_path: string | null;
   poster_path: string | null;
-
   genre_ids: number[];
-genres: genre[]
+  genres: genre[];
   release_date: string;
   original_language: string;
-runtime: number
+  runtime: number;
   popularity: number;
   vote_average: number;
   vote_count: number;
-  tagline: string
+  tagline: string;
   adult: boolean;
   video: boolean;
 }
@@ -29,9 +29,9 @@ export interface HeaderLinksType {
   title: string;
   id: number;
   // link: string;
-  type: string | null
-  href: string
-  burgerMenu: boolean
+  type: string | null;
+  href: string;
+  burgerMenu: boolean;
 }
 
 export type actor = {
@@ -47,27 +47,26 @@ export type actor = {
   popularity: number;
   profile_path: string | null;
   order: number;
-
-}
+};
 
 export interface actorsResponse {
-  cast: actor[]
+  cast: actor[];
 }
 
- export interface IPopularCountries {
-    iso_3166_1: string ,
-    english_name: string ,
-    name: string
-  }
+export interface IPopularCountries {
+  iso_3166_1: string;
+  english_name: string;
+  name: string;
+}
 
-  export type breadCrumbsCatalog = {
-    title: string | undefined,
-    value?: string
-  }
+export type breadCrumbsCatalog = {
+  title: string | undefined;
+  value?: string;
+};
 
-  export type MovieResponse = {
+export type MovieResponse = {
   results: Movie[];
-  total_results: number
+  total_results: number;
 };
 
 export interface ActorDetails {
@@ -127,5 +126,21 @@ export interface MovieCredit {
   popularity?: number;
   character?: string;
   overview?: string;
+}
 
+export interface CollectionItem {
+  id: number;
+  title: string;
+  subTitle: string;
+  link: string;
+  icon: LucideIcon;
+  type?: string
+}
+import { ReactNode } from "react";
+
+export interface TypeButton {
+  id: number;
+  title: string;
+  type: "movie" | "tv" | "cartoon";
+  icon: ReactNode;
 }

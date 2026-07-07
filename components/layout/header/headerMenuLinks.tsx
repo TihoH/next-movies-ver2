@@ -80,6 +80,7 @@ export default function HeaderMenuLinks({
         <HeadaerHoverMenu
           dataList={isActiveHoverId === 2 ? ganresMovies : ganresTv}
           isActiveHoverId={isActiveHoverId}
+          type={isActiveHoverId === 2 ? "movie" : "tv"}
         />
       </div>
     </div>
